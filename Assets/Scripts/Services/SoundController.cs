@@ -1,4 +1,4 @@
-public class SoundController
+public class SoundController : ISoundController
 {
     public void PlaySound(string soundName)
     {

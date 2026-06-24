@@ -3,9 +3,9 @@ using Zenject;
 
 public class GameBootstrapper : MonoBehaviour
 {
-    [Inject] private SoundController _soundController;
-    [Inject] private InputService _inputService;
-    [Inject] private SaveSystem _saveSystem;
+    [Inject] private ISoundController _soundController;
+    [Inject] private IInputService _inputService;
+    [Inject] private ISaveSystem _saveSystem;
 
     void Start()
     {

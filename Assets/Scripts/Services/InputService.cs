@@ -1,4 +1,4 @@
-public class InputService
+public class InputService : IInputService
 {
     public bool IsJumpPressed()
     {

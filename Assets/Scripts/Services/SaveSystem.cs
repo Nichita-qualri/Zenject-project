@@ -1,4 +1,4 @@
-public class SaveSystem
+public class SaveSystem : ISaveSystem
 {
     public void Save(string key, int value)
     {

@@ -4,8 +4,8 @@ public class ProjectInstaller : MonoInstaller
 {
     public override void InstallBindings()
     {
-        Container.Bind<SoundController>().AsSingle().NonLazy();
-        Container.Bind<InputService>().AsSingle().NonLazy();
-        Container.Bind<SaveSystem>().AsSingle().NonLazy();
+        Container.Bind<ISoundController>().To<SoundController>().AsSingle().NonLazy();
+        Container.Bind<IInputService>().To<InputService>().AsSingle().NonLazy();
+        Container.Bind<ISaveSystem>().To<SaveSystem>().AsSingle().NonLazy();
     }
 }
